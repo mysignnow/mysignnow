@@ -171,7 +171,7 @@ const initialState: StudioState = {
       {
         id: 'seed-phone',
         kind: 'text',
-        text: '(903) 555-0142',
+        text: '(855) 885-3555',
         font: 'sans',
         x: 0.5,
         y: 0.82,
